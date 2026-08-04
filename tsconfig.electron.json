@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+
+    "target": "ES2022",
+
+    "module": "NodeNext",
+
+    "moduleResolution": "NodeNext",
+
+    "outDir": "dist-electron",
+
+    "rootDir": ".",
+
+    "strict": true,
+
+    "esModuleInterop": true,
+
+    "skipLibCheck": true,
+
+    "allowJs": true,
+
+    "types": [
+      "node",
+      "electron"
+    ]
+
+  },
+
+  "include": [
+    "electron/**/*.ts",
+    "database/**/*.ts"
+  ],
+
+  "exclude": [
+    "node_modules",
+    "dist",
+    "src"
+  ]
+}
